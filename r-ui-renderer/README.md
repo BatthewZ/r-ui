@@ -25,8 +25,8 @@ theme by name. The format is version 2; version-1 documents of the earlier `resp
 not render.
 
 **[Try it in the playground](https://batthewz.github.io/r-ui/playground/)**: edit a document
-and watch it render, replay it as a stream, and read the validator's issues. It is built from
-the latest release.
+and watch it render, replay it as a stream, read the validator's issues, and export the render
+as one standalone HTML file. It is built from the latest release.
 
 > Status: pre-release (0.1.4). See [CHANGELOG.md](./CHANGELOG.md).
 

@@ -51,6 +51,7 @@ src/
 scripts/                  the gates (`verify:*`), their tests and fixtures; browser/ holds the
                           browser checks, run by browser-check.mjs against the playground
 playground/               a consumer app: editor, live preview, issue panel, streaming replay,
+                          a standalone HTML export of the preview,
                           and the full-page route `/?view=<name>` (a corpus or control document) the
                           browser checks drive
 test-utils.ts             shared test helpers (not shipped)
